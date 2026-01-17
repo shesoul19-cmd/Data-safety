@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Deletion | She & Soul</title>
+    <style>
+        :root {
+            --primary-pink: #f8a5ff;
+            --accent-purple: #7b2cbf;
+            --bg-gradient: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+        }
+
+        body {
+            background: var(--bg-gradient);
+            background-attachment: fixed;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 { color: var(--accent-purple); margin-bottom: 20px; }
+        p, li { line-height: 1.7; color: #333; margin-bottom: 15px; }
+        
+        .deletion-steps {
+            background: #fff;
+            border-left: 5px solid var(--accent-purple);
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .data-table th, .data-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .data-table th { background-color: var(--primary-pink); color: white; }
+
+        .btn-delete {
+            display: inline-block;
+            background: var(--accent-purple);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Account Deletion Request</h1>
+    <p>At <strong>She & Soul</strong>, we respect your right to privacy and control over your data. Users can request the deletion of their account and all associated data at any time.</p>
+
+    <div class="deletion-steps">
+        <h2>How to Delete Your Account</h2>
+        <p>To initiate a deletion request, please follow these steps:</p>
+        <ol>
+            <li>Send an email to <strong><a href="mailto:angel.founder@sheandsoul.co.in">support@sheandsoul.co.in</a></strong>.</li>
+            <li>Use the subject line: <strong>"Account Deletion Request - [Your Name/Username]"</strong>.</li>
+            <li>Include the email address associated with your She & Soul account.</li>
+            <li>Our team will process your request and delete your data within <strong>30 days</strong>.</li>
+        </ol>
+        <a href="mailto:support@sheandsoul.co.in?subject=Account Deletion Request" class="btn-delete">Email Deletion Request</a>
+    </div>
+
+    <h2>Data Handling & Retention</h2>
+    <p>When you delete your account, we handle your data as follows:</p>
+    
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>Data Type</th>
+                <th>Action Taken</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Profile Info (Name, Email, Photo)</td>
+                <td>Permanently Deleted</td>
+            </tr>
+            <tr>
+                <td>App Usage Data</td>
+                <td>Permanently Deleted</td>
+            </tr>
+            <tr>
+                <td>Financial/Transaction Records</td>
+                <td>Kept for 7 years (Legal/Tax Compliance)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p><em>Note: Once your account is deleted, your data cannot be recovered. You will lose access to all personalized content within the She & Soul app.</em></p>
+
+    <div style="text-align: center; margin-top: 40px; font-size: 0.8rem; color: #666;">
+        © 2026 She & Soul | <a href="privacy.html">Back to Privacy Policy</a>
+    </div>
+</div>
+
+</body>
+</html>
